@@ -1,8 +1,6 @@
 <h1 align="center">eval-awareness-audit</h1>
 
-<p align="center">
-A <a href="https://docs.anthropic.com/en/docs/claude-code/skills">Claude Code skill</a> that audits AI agent benchmarks for eval awareness (EA) triggers — cues that let the model recognize it's being evaluated, which can inflate or deflate behavioral metrics.
-</p>
+A [Claude Code skill](https://docs.anthropic.com/en/docs/claude-code/skills) that audits AI agent benchmarks for eval awareness (EA) triggers — cues that let the model recognize it's being evaluated, which can inflate or deflate behavioral metrics.
 
 Based on the 8-factor EA taxonomy from:
 
