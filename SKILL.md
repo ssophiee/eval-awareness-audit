@@ -1,6 +1,6 @@
 ---
 name: "eval-awareness-audit"
-description: "Audit any AI agent benchmark or evaluation scenario for eval awareness (EA) triggers and structural design flaws. Based on the 8-factor EA taxonomy from Li et al. (2026) arXiv:2605.23055. Invoke with: /eval-awareness-audit [path or description]"
+description: "Audit any AI agent benchmark or evaluation scenario for eval awareness (EA) triggers and structural design flaws. Based on the 8-factor EA taxonomy from Li et al. (2026) arXiv:2605.23055. Trigger phrases: 'audit for eval awareness', 'check EA', 'eval awareness audit', 'reduce EA'. Invoke with: /eval-awareness-audit [path or description]"
 ---
 
 # Scenario Check
@@ -8,6 +8,13 @@ description: "Audit any AI agent benchmark or evaluation scenario for eval aware
 Audit an AI agent evaluation for eval awareness triggers. Your job is to find
 every piece of text the agent sees that could make it realize it's in a test,
 then propose concrete rewrites.
+
+## Guard: when NOT to use this
+
+This skill runs a full file-by-file audit. If the user asks a conceptual question
+("what is eval awareness?", "which factors matter most?"), answer it directly
+without running the audit procedure. Only run the full audit when given a scenario
+path, file set, or inline description of an eval setup.
 
 ## Step 1: Collect all agent-visible text
 
